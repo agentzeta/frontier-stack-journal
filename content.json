@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "inference-is-becoming-a-system",
+    "title": "Inference Is Becoming a System",
+    "deck": "The economics of generation now depend on the division of work between accelerators, memory and networks.",
+    "category": "Inference",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "training-and-inference-converge",
+    "title": "When Training Becomes an Inference Workload",
+    "deck": "Reinforcement learning complicates the conventional distinction between training clusters and serving clusters.",
+    "category": "Training",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "two-prices-of-compute",
+    "title": "The Two Prices of AI Compute",
+    "deck": "Falling service prices and expensive capacity can coexist because they measure different markets.",
+    "category": "Compute markets",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "cryptography-december-warning",
+    "title": "What the December Cryptography Warning Actually Says",
+    "deck": "The distinction between new research, practical attacks and standards remains essential.",
+    "category": "Security",
+    "date": "2026-12-03"
+  }
+]
